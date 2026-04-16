@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator IPK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <div class="container">
+            <h1>Kalkulator IPK</h1>
+
+            <label for="ipk">Isi IPK Anda</label>
+            <input type="number" id="ipk" step="0.01" placeholder="Contoh: 3.65">
+
+            <label for="totalSks">Total SKS Sekarang</label>
+            <input type="number" id="totalSks" placeholder="Contoh: 96">
+
+            <label for="ipBaru">Isi IP Matkul Kira-kira Anda</label>
+            <input type="number" id="ipBaru" step="0.01" placeholder="Contoh: 4.00">
+
+            <label for="sks">Isi SKS Matkul yang Ingin Dihitung</label>
+            <input type="number" id="sks" placeholder="Contoh: 4">
+
+            <button onclick="hitungIPK()">Hitung IPK Baru</button>
+            <div class="result" id="hasil">
+                Nilai IPK kira-kira anda
+            </div>
+        </div>
+    <script src="script.js"></script>
+    </body>
+</html>
